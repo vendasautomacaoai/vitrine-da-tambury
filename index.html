@@ -191,6 +191,8 @@ form input,form select{width:100%;font:inherit;font-size:16px;padding:15px 16px;
 form input:hover,form select:hover{border-color:var(--tinta2)}
 form input:focus,form select:focus{outline:0;border-color:var(--verde);box-shadow:0 0 0 4px rgba(30,70,52,.14)}
 .form-nota{font-size:13.5px;color:var(--tinta2);margin-top:16px}
+.preco-vitrine{border-left:2px solid var(--terra);padding-left:16px;margin-bottom:28px;font-size:15.5px;color:var(--tinta2);max-width:34em}
+.preco-vitrine b{color:var(--terra);font-weight:700;white-space:nowrap}
 .btn-verde{background:var(--verde)}
 .btn-verde:hover{background:var(--verde2);box-shadow:0 14px 28px rgba(20,51,37,.25)}
 
@@ -215,6 +217,9 @@ footer a{font-weight:600;text-decoration-color:var(--terra);text-underline-offse
 .banner-site h2{font-family:var(--serif);font-weight:650;font-size:clamp(26px,3.4vw,38px);line-height:1.08;letter-spacing:-.015em}
 .banner-site h2 em{font-style:italic;color:var(--verde)}
 .banner-site p{color:var(--tinta2);margin-top:10px;max-width:44em;font-size:16px}
+.banner-site .bs-planos{margin-top:18px;padding-top:15px;border-top:1px solid var(--linha2);font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;line-height:1.95;color:var(--tinta);max-width:54em}
+.banner-site .bs-planos b{color:var(--terra);font-weight:600;white-space:nowrap}
+.banner-site .bs-planos .sep{color:var(--terra);padding:0 7px}
 .banner-site .btn{margin-top:0;white-space:nowrap}
 .quer-site{font-size:13.5px;font-weight:600;color:var(--terra);text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:1px}
 .quer-site:hover{color:var(--terra2)}
@@ -374,6 +379,7 @@ footer a{font-weight:600;text-decoration-color:var(--terra);text-underline-offse
   <div>
     <h2 id="bs-titulo">Sua loja ainda <em>não tem site?</em></h2>
     <p id="bs-texto">A Vitrine já coloca sua loja no mapa da rua. Se quiser um site só seu — com seus produtos, fotos e botão de WhatsApp — a gente monta pra você, sem complicação.</p>
+    <p class="bs-planos">Na Vitrine: <b>30 dias grátis</b>, depois <b>R$ 19,90/mês</b><span class="sep" aria-hidden="true">·</span>Site próprio a partir de <b>R$ 297 + R$ 49,90/mês</b>, com a Vitrine inclusa — sem pagar os dois.</p>
   </div>
   <a class="btn" href="https://wa.me/5511999099102?text=Ol%C3%A1!%20Tenho%20um%20com%C3%A9rcio%20na%20Estrada%20do%20Tambory%20e%20quero%20um%20site%20pra%20minha%20loja." target="_blank" rel="noopener">Quero um site <span class="tel">(11) 99909-9102</span><span class="seta" aria-hidden="true">→</span></a>
 </div></section>
@@ -405,6 +411,7 @@ footer a{font-weight:600;text-decoration-color:var(--terra);text-underline-offse
       <li><span class="bn">d.</span><div><h3>Sem precisar de site</h3><p>Se a loja ainda não tem site, a vitrine é a presença digital dela. Se já tem, o link entra junto no card.</p></div></li>
     </ul>
     <div>
+      <p class="preco-vitrine">Entrar na Vitrine: <b>primeiros 30 dias grátis</b>, depois <b>R$ 19,90/mês</b> pra manter sua loja na lista da rua.</p>
       <form id="form-entrar" novalidate>
         <div class="campo"><label for="f-loja">Nome da loja</label><input id="f-loja" name="loja" type="text" autocomplete="organization" placeholder="Ex.: Padaria do Seu Zé" required></div>
         <div class="campo"><label for="f-ramo">Ramo</label>
@@ -486,6 +493,7 @@ footer a{font-weight:600;text-decoration-color:var(--terra);text-underline-offse
       <div class="campo check" style="padding-top:0;margin-bottom:18px"><input id="b-ativo" type="checkbox" checked><label for="b-ativo" style="margin:0;text-transform:none;letter-spacing:0;font-family:var(--sans);font-size:15px;color:var(--tinta)">Mostrar o banner no site</label></div>
       <div class="campo"><label for="b-titulo">Título do banner</label><input id="b-titulo" type="text"></div>
       <div class="campo"><label for="b-texto">Texto do banner</label><textarea id="b-texto"></textarea></div>
+      <p class="form-nota" style="margin:0 0 16px">A linha de preços abaixo do texto (30 dias grátis → R$ 19,90/mês · site a partir de R$ 297 + R$ 49,90/mês) é fixa no site e aparece sempre, mesmo editando título e texto aqui.</p>
       <button class="adm-btn" type="submit">Salvar banner</button>
     </form>
 
