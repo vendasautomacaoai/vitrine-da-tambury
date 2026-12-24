@@ -206,6 +206,60 @@ footer a{font-weight:600;text-decoration-color:var(--terra);text-underline-offse
 .topo:hover{color:var(--terra)}
 .wordmark{font-family:var(--serif);font-weight:900;font-size:clamp(72px,13.5vw,196px);line-height:.82;letter-spacing:-.03em;text-align:center;color:var(--verde);opacity:.14;white-space:nowrap;transform:translateY(.18em);margin-top:44px;user-select:none}
 
+
+/* banner: site para quem nao tem */
+.banner-site{margin-top:72px;border-top:2px solid var(--tinta);border-bottom:2px solid var(--tinta);background:var(--papel2)}
+.banner-site .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:36px;align-items:center;padding-top:40px;padding-bottom:40px}
+.banner-site .bs-num{font-family:var(--serif);font-style:italic;font-weight:900;font-size:clamp(56px,7vw,88px);line-height:.9;color:var(--terra)}
+.banner-site .bs-num small{display:block;font-family:var(--mono);font-style:normal;font-weight:400;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--tinta2);margin-top:8px}
+.banner-site h2{font-family:var(--serif);font-weight:650;font-size:clamp(26px,3.4vw,38px);line-height:1.08;letter-spacing:-.015em}
+.banner-site h2 em{font-style:italic;color:var(--verde)}
+.banner-site p{color:var(--tinta2);margin-top:10px;max-width:44em;font-size:16px}
+.banner-site .btn{margin-top:0;white-space:nowrap}
+.quer-site{font-size:13.5px;font-weight:600;color:var(--terra);text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:1px}
+.quer-site:hover{color:var(--terra2)}
+.destaque-selo{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:var(--terra);color:#fff;border-radius:999px;padding:4px 10px;margin-left:10px;vertical-align:middle;white-space:nowrap}
+@media(max-width:820px){.banner-site .wrap{grid-template-columns:1fr;gap:18px}.banner-site .btn{justify-self:start}}
+
+/* ADM */
+.adm-link{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta2);text-decoration:none;opacity:.55}
+.adm-link:hover{opacity:1;color:var(--terra)}
+.adm{position:fixed;inset:0;z-index:100;background:var(--papel);overflow-y:auto;display:none}
+.adm.aberto{display:block}
+.adm .wrap{padding-top:36px;padding-bottom:80px;max-width:980px}
+.adm-topo{display:flex;align-items:baseline;gap:18px;border-bottom:2px solid var(--tinta);padding-bottom:16px;flex-wrap:wrap}
+.adm-topo h2{font-family:var(--serif);font-weight:900;font-size:34px;letter-spacing:-.015em}
+.adm-topo .meta{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--tinta2)}
+.adm-topo .fechar{margin-left:auto}
+.adm h3{font-family:var(--serif);font-weight:650;font-size:23px;margin:38px 0 16px}
+.adm .grade{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+.adm .campo{margin-bottom:16px}
+.adm label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--tinta2);margin-bottom:6px}
+.adm input[type=text],.adm input[type=email],.adm input[type=password],.adm input[type=number],.adm textarea,.adm select{width:100%;font:inherit;font-size:15.5px;padding:12px 14px;border:1.5px solid var(--linha2);background:var(--branco);color:var(--tinta);border-radius:4px}
+.adm textarea{min-height:84px;resize:vertical}
+.adm .check{display:flex;align-items:center;gap:10px;font-size:15px;padding-top:26px}
+.adm .check input{width:19px;height:19px;accent-color:var(--verde)}
+.adm-btn{display:inline-flex;align-items:center;gap:8px;background:var(--verde);color:var(--papel);border:0;border-radius:999px;font:inherit;font-weight:700;font-size:15px;padding:13px 24px;cursor:pointer}
+.adm-btn:hover{background:var(--verde2)}
+.adm-btn.sec{background:transparent;color:var(--tinta);border:1.5px solid var(--tinta)}
+.adm-btn.sec:hover{background:var(--tinta);color:var(--papel)}
+.adm-btn.perigo{background:transparent;color:var(--terra);border:1.5px solid var(--terra)}
+.adm-btn.perigo:hover{background:var(--terra);color:#fff}
+.adm-btn:disabled{opacity:.5;cursor:wait}
+.adm-msg{margin-top:16px;font-size:15px}
+.adm-msg.erro{color:var(--terra2);font-weight:600}
+.adm-msg.ok{color:var(--verde);font-weight:600}
+.adm-lista{list-style:none;border-top:1px solid var(--linha)}
+.adm-lista li{display:flex;align-items:center;gap:14px;padding:13px 2px;border-bottom:1px solid var(--linha);flex-wrap:wrap}
+.adm-lista .n{font-family:var(--mono);font-size:12px;color:var(--tinta2);min-width:52px}
+.adm-lista .nome{font-weight:700}
+.adm-lista .cat{color:var(--tinta2);font-size:13.5px}
+.adm-lista .acoes-adm{margin-left:auto;display:flex;gap:8px}
+.adm-lista button{font:inherit;font-size:13.5px;font-weight:600;background:transparent;border:1.5px solid var(--linha2);border-radius:999px;padding:7px 15px;cursor:pointer}
+.adm-lista button:hover{border-color:var(--tinta)}
+.adm-lista button.excluir:hover{border-color:var(--terra);color:var(--terra)}
+@media(max-width:640px){.adm .grade{grid-template-columns:1fr}}
+
 @media(max-width:900px){
   .nav-links{display:none}
   .lede{grid-template-columns:1fr;gap:26px}
@@ -267,10 +321,10 @@ footer a{font-weight:600;text-decoration-color:var(--terra);text-underline-offse
     <p class="nota"><span class="rotulo">Sobre o guia</span>A lista segue a ordem da rua, pelo número do endereço. Achou o que procurava? Chame direto no contato da loja, sem intermediário.</p>
   </div>
   <div class="stats" role="list" aria-label="Números da rua">
-    <div class="stat" role="listitem"><div class="idx">01</div><div class="n">31</div><div class="r">Lugares na rua</div></div>
-    <div class="stat" role="listitem"><div class="idx">02</div><div class="n">24</div><div class="r">Com telefone</div></div>
-    <div class="stat" role="listitem"><div class="idx">03</div><div class="n">3</div><div class="r">WhatsApp divulgado</div></div>
-    <div class="stat" role="listitem"><div class="idx">04</div><div class="n">1</div><div class="r">Com site próprio</div></div>
+    <div class="stat" role="listitem"><div class="idx">01</div><div class="n" id="stat-total">31</div><div class="r">Lugares na rua</div></div>
+    <div class="stat" role="listitem"><div class="idx">02</div><div class="n" id="stat-tel">24</div><div class="r">Com telefone</div></div>
+    <div class="stat" role="listitem"><div class="idx">03</div><div class="n" id="stat-whats">3</div><div class="r">WhatsApp divulgado</div></div>
+    <div class="stat" role="listitem"><div class="idx">04</div><div class="n" id="stat-site">1</div><div class="r">Com site próprio</div></div>
   </div>
   <div class="hero">
     <figure class="hero-foto">
@@ -313,6 +367,16 @@ footer a{font-weight:600;text-decoration-color:var(--terra);text-underline-offse
     <span>Tente outro termo — ou a loja ainda não entrou na vitrine. Indique pelo WhatsApp no fim da página.</span>
   </div>
 </div></main>
+
+
+<section class="banner-site" id="banner-site" aria-label="Site para o seu comércio"><div class="wrap">
+  <div class="bs-num"><span id="bs-sem-site">30</span><small>lojas da rua<br>sem site</small></div>
+  <div>
+    <h2 id="bs-titulo">Sua loja ainda <em>não tem site?</em></h2>
+    <p id="bs-texto">A Vitrine já coloca sua loja no mapa da rua. Se quiser um site só seu — com seus produtos, fotos e botão de WhatsApp — a gente monta pra você, sem complicação.</p>
+  </div>
+  <a class="btn" href="https://wa.me/5511999099102?text=Ol%C3%A1!%20Tenho%20um%20com%C3%A9rcio%20na%20Estrada%20do%20Tambory%20e%20quero%20um%20site%20pra%20minha%20loja." target="_blank" rel="noopener">Quero um site <span class="tel">(11) 99909-9102</span><span class="seta" aria-hidden="true">→</span></a>
+</div></section>
 
 <section class="oportunidade"><span class="fantasma" aria-hidden="true">30</span><div class="wrap">
   <div>
@@ -366,15 +430,91 @@ footer a{font-weight:600;text-decoration-color:var(--terra);text-underline-offse
     CARAPICUÍBA / SP · CEP 06386-000<br>
     FOTOS ILUSTRATIVAS: UNSPLASH<br>
     UMA INICIATIVA SYNAPSE AUTOMAÇÃO<br>
-    <a class="topo" href="#topo">↑ Voltar ao topo</a>
+    <a class="topo" href="#topo">↑ Voltar ao topo</a><br><a class="adm-link" href="#adm" id="abrir-adm">ADM</a>
   </div>
 </div>
 <div class="wordmark" aria-hidden="true">Tambury</div>
 </footer>
 
+
+<div class="adm" id="adm" role="dialog" aria-modal="true" aria-label="Administração da Vitrine da Tambury">
+<div class="wrap">
+  <div class="adm-topo"><h2>ADM da Vitrine</h2><span class="meta">Só o dono entra</span>
+    <button type="button" class="adm-btn sec fechar" id="fechar-adm">Fechar</button></div>
+
+  <div id="adm-login">
+    <h3>Entrar</h3>
+    <form id="form-login" class="grade" style="max-width:640px">
+      <div class="campo"><label for="adm-email">E-mail</label><input id="adm-email" type="email" autocomplete="username" required></div>
+      <div class="campo"><label for="adm-senha">Senha</label><input id="adm-senha" type="password" autocomplete="current-password" required></div>
+      <div><button class="adm-btn" type="submit" id="btn-login">Entrar</button></div>
+    </form>
+    <p class="adm-msg" id="login-msg" aria-live="polite"></p>
+  </div>
+
+  <div id="adm-painel" hidden>
+    <p class="adm-msg" id="adm-msg" aria-live="polite"></p>
+
+    <h3 id="form-titulo">Cadastrar comerciante</h3>
+    <form id="form-comercio">
+      <input type="hidden" id="c-id">
+      <div class="grade">
+        <div class="campo"><label for="c-nome">Nome da loja *</label><input id="c-nome" type="text" required></div>
+        <div class="campo"><label for="c-categoria">Ramo</label><input id="c-categoria" type="text" placeholder="Ex.: Padaria / mercearia"></div>
+        <div class="campo"><label for="c-numero">Número na rua</label><input id="c-numero" type="text" inputmode="numeric" placeholder="Ex.: 1208"></div>
+        <div class="campo"><label for="c-ordem">Ordem na lista</label><input id="c-ordem" type="number" placeholder="Menor aparece antes"></div>
+        <div class="campo"><label for="c-telefone">Telefone</label><input id="c-telefone" type="text" placeholder="(11) 4002-8922"></div>
+        <div class="campo"><label for="c-whatsapp">WhatsApp</label><input id="c-whatsapp" type="text" placeholder="(11) 99999-9999"></div>
+        <div class="campo"><label for="c-email">E-mail</label><input id="c-email" type="email"></div>
+        <div class="campo"><label for="c-site">Site</label><input id="c-site" type="text" placeholder="https://..."></div>
+        <div class="campo"><label for="c-instagram">Instagram (link)</label><input id="c-instagram" type="text" placeholder="https://instagram.com/..."></div>
+        <div class="campo"><label for="c-facebook">Facebook (link)</label><input id="c-facebook" type="text"></div>
+        <div class="campo"><label for="c-tiktok">TikTok (link)</label><input id="c-tiktok" type="text"></div>
+        <div class="campo check"><input id="c-destaque" type="checkbox"><label for="c-destaque" style="margin:0;text-transform:none;letter-spacing:0;font-family:var(--sans);font-size:15px;color:var(--tinta)">Destaque na vitrine</label></div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+        <button class="adm-btn" type="submit" id="btn-salvar">Salvar comerciante</button>
+        <button class="adm-btn sec" type="button" id="btn-cancelar" hidden>Cancelar edição</button>
+      </div>
+    </form>
+
+    <h3>Comerciantes cadastrados</h3>
+    <ol class="adm-lista" id="adm-lista"></ol>
+
+    <h3>Banner “Sua loja ainda não tem site?”</h3>
+    <form id="form-banner">
+      <div class="campo check" style="padding-top:0;margin-bottom:18px"><input id="b-ativo" type="checkbox" checked><label for="b-ativo" style="margin:0;text-transform:none;letter-spacing:0;font-family:var(--sans);font-size:15px;color:var(--tinta)">Mostrar o banner no site</label></div>
+      <div class="campo"><label for="b-titulo">Título do banner</label><input id="b-titulo" type="text"></div>
+      <div class="campo"><label for="b-texto">Texto do banner</label><textarea id="b-texto"></textarea></div>
+      <button class="adm-btn" type="submit">Salvar banner</button>
+    </form>
+
+    <h3>Conta</h3>
+    <button class="adm-btn sec" type="button" id="btn-sair">Sair do ADM</button>
+  </div>
+</div>
+</div>
+
 <script>
 "use strict";
-const COMERCIOS = [{"nome": "Escola Estadual Professora Odette Algodoal Lanzara", "categoria": "Escola pública", "endereco": "Estrada do Tambory, 13 — Vila Mercês, Carapicuíba/SP", "numero": "13", "telefone": "(11) 4617-4307", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (diretório de empresas)", "obs": "Não é comércio; ponto da rua", "grupo": "Comunidade"}, {"nome": "JF Distribuidora de Gás e Água", "categoria": "Distribuidora de gás e água", "endereco": "Estrada do Tambory, 50 — Vila Mercês, Carapicuíba/SP", "numero": "50", "telefone": "(11) 91203-6737", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": "https://www.instagram.com/jfdistribuidoragasagua", "facebook": null, "tiktok": null, "fonte": "Places (local-search)", "obs": "", "grupo": "Comércio"}, {"nome": "Adega do Gera", "categoria": "Adega / bebidas", "endereco": "Estrada do Tambory, 52 — Vila Mercês, Carapicuíba/SP", "numero": "52", "telefone": "(11) 97522-6103", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": "https://www.instagram.com/_adegadogera", "facebook": null, "tiktok": null, "fonte": "Busca web (perfil do local)", "obs": "@ citado na descrição pública do local", "grupo": "Alimentação e bebidas"}, {"nome": "Lira's Moto Parts", "categoria": "Moto peças", "endereco": "Estrada do Tambory, 143 — Vila Mercês, Carapicuíba/SP", "numero": "143", "telefone": "(11) 4167-5259", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": "https://www.facebook.com/745366192190302/", "tiktok": null, "fonte": "Busca web (findglocal)", "obs": "Verificar: salão nesse trecho foi anunciado para alugar em out/2026 como ex-Lira's", "grupo": "Automotivo"}, {"nome": "Borracharia Tambory", "categoria": "Borracharia / pneus", "endereco": "Estrada do Tambory, 197 — Vila Mercês, Carapicuíba/SP", "numero": "197", "telefone": "(11) 94769-5923", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "", "grupo": "Automotivo"}, {"nome": "Salles Soluções em Prestação de Serviço e Comércio", "categoria": "Serviços e comércio", "endereco": "Estrada do Tambory, 210 — Vila Mercês, Carapicuíba/SP", "numero": "210", "telefone": "(11) 99125-4570", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places (trechos da rua)", "obs": "", "grupo": "Serviços"}, {"nome": "Car Som", "categoria": "Som automotivo / rodas e pneus", "endereco": "Estrada do Tambory, 215 — Vila Mercês, Carapicuíba/SP", "numero": "215", "telefone": "(11) 98716-5712", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (Solutudo)", "obs": "", "grupo": "Automotivo"}, {"nome": "Restaurante Recanto dos Sabores", "categoria": "Restaurante", "endereco": "Estrada do Tambory, 221 — Vila Mercês, Carapicuíba/SP", "numero": "221", "telefone": "(11) 99441-7511", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "", "grupo": "Alimentação e bebidas"}, {"nome": "Centro Automotivo Rainha", "categoria": "Oficina mecânica", "endereco": "Estrada do Tambory, 238 — Vila Mercês, Carapicuíba/SP", "numero": "238", "telefone": "(11) 94702-8824", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (Solutudo)", "obs": "", "grupo": "Automotivo"}, {"nome": "Salão de Beleza Criativa", "categoria": "Salão de beleza", "endereco": "Estrada do Tambory, 316 — Vila Mercês, Carapicuíba/SP", "numero": "316", "telefone": "(11) 3614-9014", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places (trechos da rua)", "obs": "", "grupo": "Beleza"}, {"nome": "Centro Veterinário Professora Sônia (vet_popular)", "categoria": "Veterinário / pet", "endereco": "Estrada do Tambory, 342 — Vila Mercês, Carapicuíba/SP", "numero": "342", "telefone": null, "whatsapp": "(11) 96311-8354", "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": "https://www.facebook.com/105562997822944/", "tiktok": null, "fonte": "Busca web (gleauty)", "obs": "WhatsApp divulgado publicamente", "grupo": "Serviços"}, {"nome": "Marcenaria Tambory", "categoria": "Marcenaria / móveis sob medida", "endereco": "Estrada do Tambory, 351 — Vila Mercês, Carapicuíba/SP", "numero": "351", "telefone": "(11) 94772-0461", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places / busca web", "obs": "", "grupo": "Construção e casa"}, {"nome": "Lajes Casa Sansil", "categoria": "Lajes / construção", "endereco": "Estrada do Tambory, 371 — Vila Mercês, Carapicuíba/SP", "numero": "371", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (equipment10)", "obs": "Sem telefone localizado", "grupo": "Construção e casa"}, {"nome": "L.F Depósito Santos", "categoria": "Material de construção", "endereco": "Estrada do Tambory, 396 — Vila Mercês, Carapicuíba/SP", "numero": "396", "telefone": "(11) 97343-8896", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "", "grupo": "Construção e casa"}, {"nome": "Martins Restaurante", "categoria": "Restaurante", "endereco": "Estrada do Tambory, 437 — Vila Mercês, Carapicuíba/SP", "numero": "437", "telefone": "(11) 96728-4473", "whatsapp": "(11) 96728-4473", "email": null, "site": null, "tem_site": false, "instagram": "https://www.instagram.com/martins.restaurante", "facebook": null, "tiktok": null, "fonte": "Places (link wa.me público)", "obs": "WhatsApp público no cadastro do local", "grupo": "Alimentação e bebidas"}, {"nome": "Adega Villa Tambory", "categoria": "Adega / bebidas", "endereco": "Estrada do Tambory, 475 — Vila Mercês, Carapicuíba/SP", "numero": "475", "telefone": "(11) 98307-6178", "whatsapp": "(11) 98307-6178", "email": null, "site": null, "tem_site": false, "instagram": "https://www.instagram.com/adegavillatambory/", "facebook": null, "tiktok": null, "fonte": "Busca web (perfil do local)", "obs": "Descrição pública cita WhatsApp/retirada", "grupo": "Alimentação e bebidas"}, {"nome": "Madereira Tambori", "categoria": "Madeireira", "endereco": "Estrada do Tambory, 527 — Vila Mercês, Carapicuíba/SP", "numero": "527", "telefone": "(11) 4187-2212", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places / busca web", "obs": "", "grupo": "Construção e casa"}, {"nome": "Borracharia do Juca", "categoria": "Borracharia / oficina", "endereco": "Estrada do Tambory, 611 — Vila Mercês, Carapicuíba/SP", "numero": "611", "telefone": "(11) 97066-2134", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "Outra fonte cita (11) 99491-7043 — conferir", "grupo": "Automotivo"}, {"nome": "INSJC Carapicuíba", "categoria": "Igreja / comunidade", "endereco": "Estrada do Tambory, 674 — Vila Mercês, Carapicuíba/SP", "numero": "674", "telefone": null, "whatsapp": null, "email": "insjc.carapicuiba@gmail.com", "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (YouTube público)", "obs": "Não é comércio; ponto da rua", "grupo": "Comunidade"}, {"nome": "CS Hamburgueria", "categoria": "Hamburgueria", "endereco": "Estrada do Tambory, 741 — Vila Mercês, Carapicuíba/SP", "numero": "741", "telefone": "(11) 99916-5972", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (Solutudo)", "obs": "", "grupo": "Alimentação e bebidas"}, {"nome": "San Serralheria", "categoria": "Serralheria", "endereco": "Estrada do Tambory, 747 — Vila Mercês, Carapicuíba/SP", "numero": "747", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (obraverificada)", "obs": "Sem telefone localizado", "grupo": "Construção e casa"}, {"nome": "Papelaria Doceria Tambory", "categoria": "Papelaria / doceria", "endereco": "Estrada do Tambory, 862 — Vila Mercês, Carapicuíba/SP", "numero": "862", "telefone": "(11) 3406-8765", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places / busca web", "obs": "", "grupo": "Comércio"}, {"nome": "Só Delícias — Pães e Bolos", "categoria": "Padaria / bolos", "endereco": "Estrada do Tambory, 867 — Vila Mercês, Carapicuíba/SP", "numero": "867", "telefone": "(11) 99743-1087", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (Solutudo)", "obs": "", "grupo": "Alimentação e bebidas"}, {"nome": "Sacolão Tambury", "categoria": "Hortifruti / sacolão", "endereco": "Estrada do Tambory, 968 — Vila Mercês, Carapicuíba/SP", "numero": "968", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (cadastro CNPJ público)", "obs": "Empresa ativa desde 2012; telefone não localizado", "grupo": "Alimentação e bebidas"}, {"nome": "Stock Car Retífica de Motores", "categoria": "Retífica de motores", "endereco": "Estrada do Tambory, 1104 — Vila Mercês, Carapicuíba/SP", "numero": "1104", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (OggO)", "obs": "Sem telefone localizado", "grupo": "Automotivo"}, {"nome": "Padaria Tambory", "categoria": "Padaria / mercearia", "endereco": "Estrada do Tambory, 1208 — Vila Mercês, Carapicuíba/SP", "numero": "1208", "telefone": "(11) 98926-1616", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "Desde 1994 (cadastro público)", "grupo": "Alimentação e bebidas"}, {"nome": "Empório do Caruzo", "categoria": "Empório / conveniência", "endereco": "Estrada do Tambory, 1289 — Vila Mercês, Carapicuíba/SP", "numero": "1289", "telefone": "(11) 99379-4261", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places / busca web", "obs": "", "grupo": "Alimentação e bebidas"}, {"nome": "Damys Convites", "categoria": "Convites personalizados", "endereco": "Estrada do Tambory, 1328 — Vila Mercês, Carapicuíba/SP", "numero": "1328", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (casamentos.com.br)", "obs": "Atende em endereço residencial/condomínio; sem telefone público localizado", "grupo": "Serviços"}, {"nome": "Dreams Assessoria", "categoria": "Cerimonialista / eventos", "endereco": "Estrada do Tambory, 1395 — Vila Mercês, Carapicuíba/SP", "numero": "1395", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (casamentos.com.br)", "obs": "Sem telefone público localizado", "grupo": "Serviços"}, {"nome": "Tok Final Designer — Cabeleireiros & Depilação", "categoria": "Beleza / cabeleireiro", "endereco": "Estrada do Tambory, 1695 — Vila Mercês, Carapicuíba/SP", "numero": "1695", "telefone": "(11) 4164-2055", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (guia Cotia)", "obs": "", "grupo": "Beleza"}, {"nome": "TJ Advocacia e Soluções Imobiliárias", "categoria": "Advocacia / imobiliário", "endereco": "Estrada do Tambory, s/n — Vila Mercês, Carapicuíba/SP", "numero": "s/n", "telefone": "(11) 97157-7509", "whatsapp": null, "email": null, "site": "https://www.tjadvocaciadigital.com.br/", "tem_site": true, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "Número não exibido na fonte", "grupo": "Serviços"}];
+let COMERCIOS = [{"nome": "Escola Estadual Professora Odette Algodoal Lanzara", "categoria": "Escola pública", "endereco": "Estrada do Tambory, 13 — Vila Mercês, Carapicuíba/SP", "numero": "13", "telefone": "(11) 4617-4307", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (diretório de empresas)", "obs": "Não é comércio; ponto da rua", "grupo": "Comunidade"}, {"nome": "JF Distribuidora de Gás e Água", "categoria": "Distribuidora de gás e água", "endereco": "Estrada do Tambory, 50 — Vila Mercês, Carapicuíba/SP", "numero": "50", "telefone": "(11) 91203-6737", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": "https://www.instagram.com/jfdistribuidoragasagua", "facebook": null, "tiktok": null, "fonte": "Places (local-search)", "obs": "", "grupo": "Comércio"}, {"nome": "Adega do Gera", "categoria": "Adega / bebidas", "endereco": "Estrada do Tambory, 52 — Vila Mercês, Carapicuíba/SP", "numero": "52", "telefone": "(11) 97522-6103", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": "https://www.instagram.com/_adegadogera", "facebook": null, "tiktok": null, "fonte": "Busca web (perfil do local)", "obs": "@ citado na descrição pública do local", "grupo": "Alimentação e bebidas"}, {"nome": "Lira's Moto Parts", "categoria": "Moto peças", "endereco": "Estrada do Tambory, 143 — Vila Mercês, Carapicuíba/SP", "numero": "143", "telefone": "(11) 4167-5259", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": "https://www.facebook.com/745366192190302/", "tiktok": null, "fonte": "Busca web (findglocal)", "obs": "Verificar: salão nesse trecho foi anunciado para alugar em out/2026 como ex-Lira's", "grupo": "Automotivo"}, {"nome": "Borracharia Tambory", "categoria": "Borracharia / pneus", "endereco": "Estrada do Tambory, 197 — Vila Mercês, Carapicuíba/SP", "numero": "197", "telefone": "(11) 94769-5923", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "", "grupo": "Automotivo"}, {"nome": "Salles Soluções em Prestação de Serviço e Comércio", "categoria": "Serviços e comércio", "endereco": "Estrada do Tambory, 210 — Vila Mercês, Carapicuíba/SP", "numero": "210", "telefone": "(11) 99125-4570", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places (trechos da rua)", "obs": "", "grupo": "Serviços"}, {"nome": "Car Som", "categoria": "Som automotivo / rodas e pneus", "endereco": "Estrada do Tambory, 215 — Vila Mercês, Carapicuíba/SP", "numero": "215", "telefone": "(11) 98716-5712", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (Solutudo)", "obs": "", "grupo": "Automotivo"}, {"nome": "Restaurante Recanto dos Sabores", "categoria": "Restaurante", "endereco": "Estrada do Tambory, 221 — Vila Mercês, Carapicuíba/SP", "numero": "221", "telefone": "(11) 99441-7511", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "", "grupo": "Alimentação e bebidas"}, {"nome": "Centro Automotivo Rainha", "categoria": "Oficina mecânica", "endereco": "Estrada do Tambory, 238 — Vila Mercês, Carapicuíba/SP", "numero": "238", "telefone": "(11) 94702-8824", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (Solutudo)", "obs": "", "grupo": "Automotivo"}, {"nome": "Salão de Beleza Criativa", "categoria": "Salão de beleza", "endereco": "Estrada do Tambory, 316 — Vila Mercês, Carapicuíba/SP", "numero": "316", "telefone": "(11) 3614-9014", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places (trechos da rua)", "obs": "", "grupo": "Beleza"}, {"nome": "Centro Veterinário Professora Sônia (vet_popular)", "categoria": "Veterinário / pet", "endereco": "Estrada do Tambory, 342 — Vila Mercês, Carapicuíba/SP", "numero": "342", "telefone": null, "whatsapp": "(11) 96311-8354", "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": "https://www.facebook.com/105562997822944/", "tiktok": null, "fonte": "Busca web (gleauty)", "obs": "WhatsApp divulgado publicamente", "grupo": "Serviços"}, {"nome": "Marcenaria Tambory", "categoria": "Marcenaria / móveis sob medida", "endereco": "Estrada do Tambory, 351 — Vila Mercês, Carapicuíba/SP", "numero": "351", "telefone": "(11) 94772-0461", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places / busca web", "obs": "", "grupo": "Construção e casa"}, {"nome": "Lajes Casa Sansil", "categoria": "Lajes / construção", "endereco": "Estrada do Tambory, 371 — Vila Mercês, Carapicuíba/SP", "numero": "371", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (equipment10)", "obs": "Sem telefone localizado", "grupo": "Construção e casa"}, {"nome": "L.F Depósito Santos", "categoria": "Material de construção", "endereco": "Estrada do Tambory, 396 — Vila Mercês, Carapicuíba/SP", "numero": "396", "telefone": "(11) 97343-8896", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "", "grupo": "Construção e casa"}, {"nome": "Martins Restaurante", "categoria": "Restaurante", "endereco": "Estrada do Tambory, 437 — Vila Mercês, Carapicuíba/SP", "numero": "437", "telefone": "(11) 96728-4473", "whatsapp": "(11) 96728-4473", "email": null, "site": null, "tem_site": false, "instagram": "https://www.instagram.com/martins.restaurante", "facebook": null, "tiktok": null, "fonte": "Places (link wa.me público)", "obs": "WhatsApp público no cadastro do local", "grupo": "Alimentação e bebidas"}, {"nome": "Adega Villa Tambory", "categoria": "Adega / bebidas", "endereco": "Estrada do Tambory, 475 — Vila Mercês, Carapicuíba/SP", "numero": "475", "telefone": "(11) 98307-6178", "whatsapp": "(11) 98307-6178", "email": null, "site": null, "tem_site": false, "instagram": "https://www.instagram.com/adegavillatambory/", "facebook": null, "tiktok": null, "fonte": "Busca web (perfil do local)", "obs": "Descrição pública cita WhatsApp/retirada", "grupo": "Alimentação e bebidas"}, {"nome": "Madereira Tambori", "categoria": "Madeireira", "endereco": "Estrada do Tambory, 527 — Vila Mercês, Carapicuíba/SP", "numero": "527", "telefone": "(11) 4187-2212", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places / busca web", "obs": "", "grupo": "Construção e casa"}, {"nome": "Borracharia do Juca", "categoria": "Borracharia / oficina", "endereco": "Estrada do Tambory, 611 — Vila Mercês, Carapicuíba/SP", "numero": "611", "telefone": "(11) 97066-2134", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "Outra fonte cita (11) 99491-7043 — conferir", "grupo": "Automotivo"}, {"nome": "INSJC Carapicuíba", "categoria": "Igreja / comunidade", "endereco": "Estrada do Tambory, 674 — Vila Mercês, Carapicuíba/SP", "numero": "674", "telefone": null, "whatsapp": null, "email": "insjc.carapicuiba@gmail.com", "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (YouTube público)", "obs": "Não é comércio; ponto da rua", "grupo": "Comunidade"}, {"nome": "CS Hamburgueria", "categoria": "Hamburgueria", "endereco": "Estrada do Tambory, 741 — Vila Mercês, Carapicuíba/SP", "numero": "741", "telefone": "(11) 99916-5972", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (Solutudo)", "obs": "", "grupo": "Alimentação e bebidas"}, {"nome": "San Serralheria", "categoria": "Serralheria", "endereco": "Estrada do Tambory, 747 — Vila Mercês, Carapicuíba/SP", "numero": "747", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (obraverificada)", "obs": "Sem telefone localizado", "grupo": "Construção e casa"}, {"nome": "Papelaria Doceria Tambory", "categoria": "Papelaria / doceria", "endereco": "Estrada do Tambory, 862 — Vila Mercês, Carapicuíba/SP", "numero": "862", "telefone": "(11) 3406-8765", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places / busca web", "obs": "", "grupo": "Comércio"}, {"nome": "Só Delícias — Pães e Bolos", "categoria": "Padaria / bolos", "endereco": "Estrada do Tambory, 867 — Vila Mercês, Carapicuíba/SP", "numero": "867", "telefone": "(11) 99743-1087", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (Solutudo)", "obs": "", "grupo": "Alimentação e bebidas"}, {"nome": "Sacolão Tambury", "categoria": "Hortifruti / sacolão", "endereco": "Estrada do Tambory, 968 — Vila Mercês, Carapicuíba/SP", "numero": "968", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (cadastro CNPJ público)", "obs": "Empresa ativa desde 2012; telefone não localizado", "grupo": "Alimentação e bebidas"}, {"nome": "Stock Car Retífica de Motores", "categoria": "Retífica de motores", "endereco": "Estrada do Tambory, 1104 — Vila Mercês, Carapicuíba/SP", "numero": "1104", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (OggO)", "obs": "Sem telefone localizado", "grupo": "Automotivo"}, {"nome": "Padaria Tambory", "categoria": "Padaria / mercearia", "endereco": "Estrada do Tambory, 1208 — Vila Mercês, Carapicuíba/SP", "numero": "1208", "telefone": "(11) 98926-1616", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "Desde 1994 (cadastro público)", "grupo": "Alimentação e bebidas"}, {"nome": "Empório do Caruzo", "categoria": "Empório / conveniência", "endereco": "Estrada do Tambory, 1289 — Vila Mercês, Carapicuíba/SP", "numero": "1289", "telefone": "(11) 99379-4261", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places / busca web", "obs": "", "grupo": "Alimentação e bebidas"}, {"nome": "Damys Convites", "categoria": "Convites personalizados", "endereco": "Estrada do Tambory, 1328 — Vila Mercês, Carapicuíba/SP", "numero": "1328", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (casamentos.com.br)", "obs": "Atende em endereço residencial/condomínio; sem telefone público localizado", "grupo": "Serviços"}, {"nome": "Dreams Assessoria", "categoria": "Cerimonialista / eventos", "endereco": "Estrada do Tambory, 1395 — Vila Mercês, Carapicuíba/SP", "numero": "1395", "telefone": null, "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (casamentos.com.br)", "obs": "Sem telefone público localizado", "grupo": "Serviços"}, {"nome": "Tok Final Designer — Cabeleireiros & Depilação", "categoria": "Beleza / cabeleireiro", "endereco": "Estrada do Tambory, 1695 — Vila Mercês, Carapicuíba/SP", "numero": "1695", "telefone": "(11) 4164-2055", "whatsapp": null, "email": null, "site": null, "tem_site": false, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Busca web (guia Cotia)", "obs": "", "grupo": "Beleza"}, {"nome": "TJ Advocacia e Soluções Imobiliárias", "categoria": "Advocacia / imobiliário", "endereco": "Estrada do Tambory, s/n — Vila Mercês, Carapicuíba/SP", "numero": "s/n", "telefone": "(11) 97157-7509", "whatsapp": null, "email": null, "site": "https://www.tjadvocaciadigital.com.br/", "tem_site": true, "instagram": null, "facebook": null, "tiktok": null, "fonte": "Places", "obs": "Número não exibido na fonte", "grupo": "Serviços"}];
+const MACRO = {"Distribuidora de gás e água": "Comércio", "Adega / bebidas": "Alimentação e bebidas", "Moto peças": "Automotivo", "Borracharia / pneus": "Automotivo", "Serviços e comércio": "Serviços", "Som automotivo / rodas e pneus": "Automotivo", "Restaurante": "Alimentação e bebidas", "Oficina mecânica": "Automotivo", "Salão de beleza": "Beleza", "Veterinário / pet": "Serviços", "Marcenaria / móveis sob medida": "Construção e casa", "Lajes / construção": "Construção e casa", "Material de construção": "Construção e casa", "Madeireira": "Construção e casa", "Borracharia / oficina": "Automotivo", "Igreja / comunidade": "Comunidade", "Hamburgueria": "Alimentação e bebidas", "Serralheria": "Construção e casa", "Papelaria / doceria": "Comércio", "Padaria / bolos": "Alimentação e bebidas", "Hortifruti / sacolão": "Alimentação e bebidas", "Retífica de motores": "Automotivo", "Padaria / mercearia": "Alimentação e bebidas", "Empório / conveniência": "Alimentação e bebidas", "Convites personalizados": "Serviços", "Cerimonialista / eventos": "Serviços", "Beleza / cabeleireiro": "Beleza", "Advocacia / imobiliário": "Serviços", "Escola pública": "Comunidade"};
+const SB_URL = "https://yhhupiakvrqldxqbjmca.supabase.co";
+const SB_KEY = "sb_publishable_vl8QoorrE0zb7aQxc5N37g_tyOlPif-";
+let CONFIG = {banner_ativo:true, banner_titulo:"Sua loja ainda não tem site?",
+  banner_texto:"A Vitrine já coloca sua loja no mapa da rua. Se quiser um site só seu — com seus produtos, fotos e botão de WhatsApp — a gente monta pra você, sem complicação."};
+function preparar(c){
+  c.grupo = MACRO[c.categoria] || "Serviços";
+  c.tem_site = !!c.site;
+  if (!c.endereco) c.endereco = "Estrada do Tambory, " + c.numero + " — Vila Mercês, Carapicuíba/SP";
+  return c;
+}
+function ordenar(lista){
+  return lista.slice().sort((a,b) =>
+    (b.destaque?1:0)-(a.destaque?1:0) ||
+    ((a.ordem??9999)-(b.ordem??9999)) ||
+    ((parseInt(a.numero)||99999)-(parseInt(b.numero)||99999)));
+}
 const ICONES = {
   whats:'<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 10.5c.5 2 3 4.5 5 5l1.5-1.5 2.5 1c-.5 1.5-2 2.5-3.5 2.5-4.5 0-9-4.5-9-9C5 6.5 6 5 7.5 4.5l1 2.5-1.5 1.5c.5 1 1 1.7 1.5 2Z" fill="currentColor" stroke="none" transform="scale(.92) translate(1 1)"/></svg>',
   fone:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>',
@@ -402,7 +542,8 @@ function acoes(c){
   if (c.facebook) out.push(`<a class="acao" href="${c.facebook}" target="_blank" rel="noopener">${ICONES.face}Facebook</a>`);
   if (c.tiktok) out.push(`<a class="acao" href="${c.tiktok}" target="_blank" rel="noopener">TikTok</a>`);
   if (c.email) out.push(`<a class="acao" href="mailto:${c.email}">${ICONES.mail}E-mail</a>`);
-  if (!c.tem_site) out.push(`<span class="sem-site">Sem site ainda</span>`);
+  if (!c.tem_site) out.push(`<span class="sem-site">Sem site ainda</span>`,
+    `<a class="quer-site" href="https://wa.me/5511999099102?text=${encodeURIComponent("Olá! Sou da loja "+c.nome+", na Estrada do Tambory. Quero um site pra minha loja.")}" target="_blank" rel="noopener">Quer um site assim?</a>`);
   return out.join("");
 }
 let primeiraRender = true;
@@ -411,7 +552,7 @@ function render(){
   document.getElementById("lista").innerHTML = itens.map(c => `
     <li class="item">
       <div class="numero">nº<b>${c.numero}</b></div>
-      <div><h3>${c.nome}</h3><p class="cat">${c.categoria}</p><p class="end">${c.endereco}</p></div>
+      <div><h3>${c.nome}${c.destaque ? '<span class="destaque-selo">Destaque</span>' : ""}</h3><p class="cat">${c.categoria}</p><p class="end">${c.endereco}</p></div>
       <div class="acoes">${acoes(c)}</div>
     </li>`).join("");
   if (primeiraRender && !matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
@@ -446,11 +587,11 @@ btnLimpar.addEventListener("click", () => { campoBusca.value = ""; termo = ""; b
 document.addEventListener("keydown", e => {
   if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); campoBusca.focus(); }
 });
-(function montarTicker(){
+function montarTickerFn(){
   const ramos = [...new Set(COMERCIOS.map(c => c.grupo))];
   const sequencia = ramos.map(r => `<span>${r}</span><i aria-hidden="true">*</i>`).join("");
   document.getElementById("ticker").innerHTML = sequencia + sequencia;
-})();
+}
 document.getElementById("form-entrar").addEventListener("submit", e => {
   e.preventDefault();
   const loja = document.getElementById("f-loja").value.trim();
@@ -460,7 +601,148 @@ document.getElementById("form-entrar").addEventListener("submit", e => {
   const msg = `Olá! Sou da loja ${loja} (${ramo})${numero ? `, na Estrada do Tambory, nº ${numero}` : ", na Estrada do Tambory"}. Quero entrar na Vitrine da Tambury.`;
   window.open("https://wa.me/5511999099102?text=" + encodeURIComponent(msg), "_blank", "noopener");
 });
-montarFiltros(); render();
+montarFiltros(); montarTickerFn(); render(); atualizarNumeros();
+
+function atualizarNumeros(){
+  const total=COMERCIOS.length, comSite=COMERCIOS.filter(c=>c.tem_site).length;
+  const set=(id,v)=>{const el=document.getElementById(id); if(el) el.textContent=v;};
+  set("stat-total",total); set("stat-site",comSite);
+  set("stat-whats",COMERCIOS.filter(c=>c.whatsapp).length);
+  set("stat-tel",COMERCIOS.filter(c=>c.telefone||c.whatsapp).length);
+  set("bs-sem-site",total-comSite);
+  const b=document.getElementById("banner-site");
+  if(b) b.style.display = CONFIG.banner_ativo===false ? "none" : "";
+  const t=document.getElementById("bs-titulo"), x=document.getElementById("bs-texto");
+  if(t && CONFIG.banner_titulo) t.textContent=CONFIG.banner_titulo;
+  if(x && CONFIG.banner_texto) x.textContent=CONFIG.banner_texto;
+}
+function redesenhar(){ COMERCIOS=ordenar(COMERCIOS.map(preparar)); montarFiltros(); montarTickerFn(); render(); atualizarNumeros(); }
+async function carregarDoServidor(){
+  try{
+    const h={apikey:SB_KEY,Authorization:"Bearer "+SB_KEY};
+    const [r1,r2]=await Promise.all([
+      fetch(SB_URL+"/rest/v1/tambury_comercios?select=*",{headers:h}),
+      fetch(SB_URL+"/rest/v1/tambury_config?select=*&id=eq.1",{headers:h})]);
+    if(r2.ok){const cfg=await r2.json(); if(cfg[0]) CONFIG=Object.assign(CONFIG,cfg[0]);}
+    if(r1.ok){const dados=await r1.json(); if(Array.isArray(dados)&&dados.length) COMERCIOS=dados;}
+    redesenhar();
+  }catch(e){/* sem servidor: fica a lista embutida */}
+}
+
+/* ===== ADM (login real Supabase Auth) ===== */
+const $=id=>document.getElementById(id);
+let token=sessionStorage.getItem("tambury_adm_token")||"";
+function msg(id,texto,classe){const el=$(id); el.textContent=texto||""; el.className="adm-msg "+(classe||"");}
+async function api(caminho,opcoes={}){
+  const r=await fetch(SB_URL+caminho,{...opcoes,headers:{apikey:SB_KEY,Authorization:"Bearer "+(token||SB_KEY),
+    "Content-Type":"application/json",Prefer:"return=representation",...(opcoes.headers||{})}});
+  if(!r.ok){const t=await r.text(); throw new Error(r.status+" "+t.slice(0,180));}
+  return r.status===204?null:r.json();
+}
+function abrirAdm(e){ if(e)e.preventDefault(); $("adm").classList.add("aberto"); document.body.style.overflow="hidden";
+  if(token) mostrarPainel(); else $("adm-email").focus(); }
+function fecharAdm(){ $("adm").classList.remove("aberto"); document.body.style.overflow=""; }
+$("abrir-adm").addEventListener("click",abrirAdm);
+$("fechar-adm").addEventListener("click",fecharAdm);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")fecharAdm();});
+if(location.hash==="#adm") abrirAdm();
+
+$("form-login").addEventListener("submit",async e=>{
+  e.preventDefault(); $("btn-login").disabled=true; msg("login-msg","Entrando…");
+  try{
+    const r=await fetch(SB_URL+"/auth/v1/token?grant_type=password",{method:"POST",
+      headers:{apikey:SB_KEY,"Content-Type":"application/json"},
+      body:JSON.stringify({email:$("adm-email").value.trim(),password:$("adm-senha").value})});
+    const d=await r.json();
+    if(!r.ok||!d.access_token) throw new Error("login");
+    token=d.access_token; sessionStorage.setItem("tambury_adm_token",token);
+    $("adm-senha").value=""; msg("login-msg",""); mostrarPainel();
+  }catch(err){ msg("login-msg","Não consegui entrar. Confira e-mail e senha.","erro"); }
+  $("btn-login").disabled=false;
+});
+$("btn-sair").addEventListener("click",async()=>{
+  try{await fetch(SB_URL+"/auth/v1/logout",{method:"POST",headers:{apikey:SB_KEY,Authorization:"Bearer "+token}});}catch(e){}
+  token=""; sessionStorage.removeItem("tambury_adm_token");
+  $("adm-painel").hidden=true; $("adm-login").hidden=false;
+});
+async function mostrarPainel(){
+  $("adm-login").hidden=true; $("adm-painel").hidden=false;
+  try{
+    const dados=await api("/rest/v1/tambury_comercios?select=*");
+    if(Array.isArray(dados)&&dados.length) COMERCIOS=dados;
+    const cfg=await api("/rest/v1/tambury_config?select=*&id=eq.1");
+    if(cfg&&cfg[0]) CONFIG=Object.assign(CONFIG,cfg[0]);
+    redesenhar(); listarAdm(); preencherBanner();
+    msg("adm-msg","Conectado. "+COMERCIOS.length+" comerciantes no servidor.","ok");
+  }catch(err){
+    msg("adm-msg","Entrei, mas as tabelas da Vitrine ainda não existem no Supabase. Rode o arquivo supabase-tambury.sql no SQL Editor do Supabase uma vez e recarregue.","erro");
+    listarAdm(); preencherBanner();
+  }
+}
+function listarAdm(){
+  $("adm-lista").innerHTML=ordenar(COMERCIOS).map(c=>`
+    <li><span class="n">nº ${c.numero}</span><span class="nome">${c.nome}</span>
+    <span class="cat">${c.categoria||""}${c.destaque?" · destaque":""}${c.site?" · com site":""}</span>
+    <span class="acoes-adm">
+      <button type="button" data-editar="${c.id||""}">Editar</button>
+      <button type="button" class="excluir" data-excluir="${c.id||""}">Excluir</button>
+    </span></li>`).join("");
+  document.querySelectorAll("[data-editar]").forEach(b=>b.addEventListener("click",()=>editar(b.dataset.editar)));
+  document.querySelectorAll("[data-excluir]").forEach(b=>b.addEventListener("click",()=>excluir(b.dataset.excluir)));
+}
+const CAMPOS=["nome","categoria","numero","ordem","telefone","whatsapp","email","site","instagram","facebook","tiktok"];
+function editar(id){
+  const c=COMERCIOS.find(x=>String(x.id)===String(id)); if(!c)return;
+  $("c-id").value=c.id||"";
+  CAMPOS.forEach(f=>$("c-"+f).value=c[f]??"");
+  $("c-destaque").checked=!!c.destaque;
+  $("form-titulo").textContent="Editar: "+c.nome; $("btn-cancelar").hidden=false;
+  $("c-nome").focus(); window.scrollTo(0,0);
+}
+function limparForm(){
+  $("form-comercio").reset(); $("c-id").value="";
+  $("form-titulo").textContent="Cadastrar comerciante"; $("btn-cancelar").hidden=true;
+}
+$("btn-cancelar").addEventListener("click",limparForm);
+$("form-comercio").addEventListener("submit",async e=>{
+  e.preventDefault(); $("btn-salvar").disabled=true;
+  const dados={destaque:$("c-destaque").checked};
+  CAMPOS.forEach(f=>{const v=$("c-"+f).value.trim(); dados[f]=v===""?null:v;});
+  dados.nome=dados.nome||"Sem nome"; dados.categoria=dados.categoria||"Serviços";
+  dados.numero=dados.numero||"s/n"; dados.ordem=dados.ordem===null?9999:parseInt(dados.ordem)||0;
+  try{
+    const id=$("c-id").value;
+    if(id) await api("/rest/v1/tambury_comercios?id=eq."+id,{method:"PATCH",body:JSON.stringify(dados)});
+    else await api("/rest/v1/tambury_comercios",{method:"POST",body:JSON.stringify(dados)});
+    limparForm(); await mostrarPainel();
+    msg("adm-msg","Salvo. O site já mostra a mudança.","ok");
+  }catch(err){ msg("adm-msg","Não salvou: "+err.message,"erro"); }
+  $("btn-salvar").disabled=false;
+});
+async function excluir(id){
+  const c=COMERCIOS.find(x=>String(x.id)===String(id));
+  if(!confirm("Excluir "+(c?c.nome:"este comerciante")+" da Vitrine?"))return;
+  try{ await api("/rest/v1/tambury_comercios?id=eq."+id,{method:"DELETE"});
+    await mostrarPainel(); msg("adm-msg","Excluído.","ok");
+  }catch(err){ msg("adm-msg","Não excluiu: "+err.message,"erro"); }
+}
+function preencherBanner(){
+  $("b-ativo").checked=CONFIG.banner_ativo!==false;
+  $("b-titulo").value=CONFIG.banner_titulo||""; $("b-texto").value=CONFIG.banner_texto||"";
+}
+$("form-banner").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const dados={id:1,banner_ativo:$("b-ativo").checked,
+    banner_titulo:$("b-titulo").value.trim(),banner_texto:$("b-texto").value.trim()};
+  try{
+    await api("/rest/v1/tambury_config",{method:"POST",body:JSON.stringify(dados),
+      headers:{Prefer:"resolution=merge-duplicates,return=representation"}});
+    CONFIG=Object.assign(CONFIG,dados); atualizarNumeros();
+    msg("adm-msg","Banner salvo.","ok");
+  }catch(err){ msg("adm-msg","Não salvou o banner: "+err.message,"erro"); }
+});
+carregarDoServidor();
+
 </script>
 </body>
 </html>
